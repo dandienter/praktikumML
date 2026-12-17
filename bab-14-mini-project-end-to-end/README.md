@@ -65,6 +65,49 @@ end-to-end mengikuti seluruh tahapan **CRISP-DM** - dari pemilihan dataset sampa
 2. Jawab 13 pertanyaan cukup dengan menekan tombol; untuk umur/tekanan darah/kolesterol/detak jantung/oldpeak boleh juga mengetik angka sendiri bila tidak ada di tombol.
 3. Terima hasil prediksi + probabilitas. Kirim `/batal` untuk berhenti kapan saja.
 
+## SIAGA - Prediksi Risiko Dropout Mahasiswa (Paket Final Bab 14)
+
+SIAGA adalah aplikasi web prediksi risiko dropout mahasiswa dengan model
+Random Forest dari dataset UCI Predict Students Dropout and Academic Success
+(4.424 mahasiswa, kelas Dropout, Enrolled, dan Graduate).
+
+- Aplikasi live: https://siaga.unindra.web.id
+- Akurasi data uji: 76,4 persen
+- F1 macro: 0,7159
+- Folder paket lengkap (laporan, presentasi 14 slide, panduan demo, video demo,
+  notebook, aplikasi, dan model 23 MB):
+  https://drive.google.com/drive/folders/1DR8g9ZwzQfWFM06yLWQ4oxYGu5atWFuP
+
+### Berkas SIAGA di folder ini
+
+| File | Keterangan |
+|---|---|
+| `Notebook Bab 14 SIAGA.ipynb` | Notebook pelatihan dan evaluasi model SIAGA |
+| `app.py` | Kode aplikasi web Streamlit SIAGA |
+| `fitur_default.json` | Nilai default fitur untuk aplikasi |
+
+Laporan Bab 14 SIAGA (pdf dan docx), Presentasi Bab 14 SIAGA (pptx dan pdf),
+Panduan Demo SIAGA (pdf dan docx), Video Demo SIAGA.mp4, dan model_dropout.pkl
+tersedia di folder Drive di atas.
+
+### Cara demo aplikasi live
+
+1. Buka https://siaga.unindra.web.id
+2. Isi profil mahasiswa: nilai semester 1 dan 2 (skala 0 sampai 20), mata
+   kuliah diambil dan lulus tiap semester, tunggakan, kelancaran biaya kuliah,
+   beasiswa, dan umur saat masuk kuliah.
+3. Klik tombol Prediksi, lalu baca hasil kelas dan probabilitas tiap kelas.
+
+### Cara menjalankan secara lokal
+
+1. Unduh `model_dropout.pkl` dari folder Drive di atas, lalu letakkan dalam
+   satu folder bersama `app.py` dan `fitur_default.json`.
+2. Pasang dependensi: `pip install streamlit pandas numpy joblib scikit-learn`
+3. Jalankan: `streamlit run app.py`
+4. Buka alamat lokal yang ditampilkan Streamlit di peramban.
+
+Hasil prediksi adalah alat bantu peringatan dini, bukan keputusan akhir.
+
 ## 🔙 Kembali
 
 ← [README Utama](../README.md)
