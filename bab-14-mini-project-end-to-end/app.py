@@ -9,7 +9,32 @@ import streamlit as st
 KELAS = ['Dropout', 'Enrolled', 'Graduate']
 
 st.set_page_config(page_title='SIAGA - Prediksi Dropout', page_icon='🎓')
+
+with st.sidebar:
+    st.header('Tentang SIAGA')
+    st.write('SIAGA (Sistem Informasi Akademik Gagal Studi) adalah aplikasi '
+             'peringatan dini risiko dropout mahasiswa.')
+    st.subheader('Keterangan Tugas')
+    st.write('Tugas Machine Learning Bab 14 - Mini Project End-to-End: '
+             'Komparasi Model, Tuning, dan Deployment. '
+             'Dosen pengampu: Nurfidah Dwitiyanti.')
+    st.subheader('Creator')
+    st.write('Ahmad Dandi Subhani')
+    st.write('NPM 202343500126')
+    st.write('Teknik Informatika, Universitas Indraprasta PGRI (UNINDRA), Kelas R7B')
+    st.subheader('Tautan')
+    st.markdown('[GitHub - praktikumML Bab 14]'
+                '(https://github.com/dandienter/praktikumML/tree/main/bab-14-mini-project-end-to-end)')
+    st.markdown('[Folder Drive - Laporan dan Presentasi]'
+                '(https://drive.google.com/drive/folders/1DR8g9ZwzQfWFM06yLWQ4oxYGu5atWFuP)')
+    st.markdown('[Sumber Dataset - UCI Machine Learning Repository]'
+                '(https://archive.ics.uci.edu/dataset/697/predict+students+dropout+and+academic+success)')
+
 st.title('SIAGA - Prediksi Risiko Dropout Mahasiswa')
+st.caption('Tugas Machine Learning Bab 14 Mini Project End-to-End | '
+           'Creator: Ahmad Dandi Subhani (NPM 202343500126), '
+           'Teknik Informatika UNINDRA Kelas R7B | '
+           '[GitHub](https://github.com/dandienter/praktikumML/tree/main/bab-14-mini-project-end-to-end)')
 st.write('Isi profil mahasiswa di bawah ini, lalu klik tombol Prediksi. '
          'Nilai memakai skala 0-20 sesuai dataset UCI.')
 
@@ -80,6 +105,14 @@ if st.button('Prediksi', type='primary'):
     else:
         st.success('Berada di jalur lulus. Pertahankan performa akademiknya.')
 
+st.divider()
 st.caption('Model: Random Forest, dilatih dari dataset UCI Predict Students Dropout '
            'and Academic Success (4.424 mahasiswa). Akurasi data uji 76,4 persen. '
            'Hasil prediksi adalah alat bantu peringatan dini, bukan keputusan akhir.')
+st.caption('SIAGA - Tugas Machine Learning Bab 14 Mini Project End-to-End | '
+           'Creator: Ahmad Dandi Subhani, NPM 202343500126, '
+           'Teknik Informatika UNINDRA Kelas R7B, '
+           'Dosen pengampu Nurfidah Dwitiyanti | '
+           '[GitHub](https://github.com/dandienter/praktikumML/tree/main/bab-14-mini-project-end-to-end) | '
+           '[Folder Drive](https://drive.google.com/drive/folders/1DR8g9ZwzQfWFM06yLWQ4oxYGu5atWFuP) | '
+           '[Dataset UCI](https://archive.ics.uci.edu/dataset/697/predict+students+dropout+and+academic+success)')
