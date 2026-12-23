@@ -21,9 +21,8 @@ Setiap bab berisi notebook praktikum yang sudah dieksekusi, modul PDF, dan READM
 | 11 | PCA dan Reduksi Dimensi | [Colab](https://colab.research.google.com/github/dandienter/praktikumML/blob/main/bab-11-pca-reduksi-dimensi/praktikum-bab-11.ipynb) | [PDF](bab-11-pca-reduksi-dimensi/Modul_Bab11_Implementasi_Python.pdf) |
 | 12 | Neural Networks | [Colab](https://colab.research.google.com/github/dandienter/praktikumML/blob/main/bab-12-neural-networks/praktikum-bab-12.ipynb) | [PDF](bab-12-neural-networks/Modul_Bab12_Implementasi_Python.pdf) |
 | 13 | Convolutional Neural Networks | [Colab](https://colab.research.google.com/github/dandienter/praktikumML/blob/main/bab-13-convolutional-neural-networks/praktikum-bab-13.ipynb) | [PDF](bab-13-convolutional-neural-networks/Modul_Bab13_Implementasi_Python.pdf) |
-| 14 | Mini Project End-to-End dan SIAGA | [Colab SIAGA](https://colab.research.google.com/github/dandienter/praktikumML/blob/main/bab-14-mini-project-end-to-end/Notebook%20Bab%2014%20SIAGA.ipynb) | [PDF](bab-14-mini-project-end-to-end/Modul_Bab14_Implementasi_Python.pdf) |
+| 14 | Mini Project End-to-End, SIAGA | [Colab SIAGA](https://colab.research.google.com/github/dandienter/praktikumML/blob/main/bab-14-mini-project-end-to-end/Notebook%20Bab%2014%20SIAGA.ipynb) | [README Bab 14](bab-14-mini-project-end-to-end/README.md) |
 
-Notebook Bab 14 materi mini project penyakit jantung juga tersedia di [Colab](https://colab.research.google.com/github/dandienter/praktikumML/blob/main/bab-14-mini-project-end-to-end/praktikum-bab-14.ipynb). Penjelasan pemisahan dua jalur Bab 14 ada di [README Bab 14](bab-14-mini-project-end-to-end/README.md).
 
 ## Proyek Akhir
 
