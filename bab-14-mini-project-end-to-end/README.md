@@ -7,6 +7,7 @@
 - Creator: Ahmad Dandi Subhani, NPM 202343500126, Teknik Informatika UNINDRA kelas R7B
 - Dosen pengampu: Nurfidah Dwitiyanti
 - Web live: https://siaga.unindra.web.id
+- Modul: [Modul_Bab14_Implementasi_Python.pdf](Modul_Bab14_Implementasi_Python.pdf)
 - Notebook: [buka di Colab](https://colab.research.google.com/github/dandienter/praktikumML/blob/main/bab-14-mini-project-end-to-end/Notebook%20Bab%2014%20SIAGA.ipynb)
 - Data: [data/Data SIAGA.csv](data/Data%20SIAGA.csv)
 - Paket laporan, presentasi, panduan demo, video, dan model: https://drive.google.com/drive/folders/1DR8g9ZwzQfWFM06yLWQ4oxYGu5atWFuP
@@ -18,6 +19,7 @@ SIAGA membandingkan Logistic Regression, SVM, Random Forest, dan Gradient Boosti
 
 | Berkas | Keterangan |
 | --- | --- |
+| `Modul_Bab14_Implementasi_Python.pdf` | Modul Bab 14 format sama bab lain, materi mini project SIAGA |
 | `Notebook Bab 14 SIAGA.ipynb` | Pelatihan, komparasi model, tuning, dan evaluasi |
 | `app.py` | Aplikasi web Streamlit SIAGA |
 | `fitur_default.json` | Nilai awal fitur aplikasi |
