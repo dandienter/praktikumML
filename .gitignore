@@ -2,5 +2,5 @@
 __pycache__/
 .ipynb_checkpoints/
 *.pyc
-*.html
-MODUL.md
+.DS_Store
+model_dropout.pkl

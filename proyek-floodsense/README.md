@@ -1,43 +1,43 @@
 # FloodSense - Prediksi Risiko Banjir
 
-Tugas Machine Learning
+Proyek alternatif Machine Learning untuk prediksi kategori risiko banjir Rendah, Sedang, dan Tinggi.
 
-- Creator: Ahmad Dandi Subhani (NPM 202343500126)
+- Creator: Ahmad Dandi Subhani, NPM 202343500126, Teknik Informatika UNINDRA kelas R7B
 - Dosen pengampu: Nurfidah Dwitiyanti
-- Link GitHub: https://github.com/dandienter/praktikumML/tree/main/proyek-floodsense
-- Link Google Drive: https://drive.google.com/drive/folders/161gaWsn8OnvgRvnb6q0dVRc9Av0HWa5_
-- Subdomain web disiapkan: https://floodsense.unindra.web.id (deploy belum jalan, menunggu persetujuan eksplisit, belum live)
+- Notebook: [buka di Colab](https://colab.research.google.com/github/dandienter/praktikumML/blob/main/proyek-floodsense/notebook_pelatihan_floodsense.ipynb)
+- Paket laporan, presentasi, panduan, video, data, dan model: https://drive.google.com/drive/folders/161gaWsn8OnvgRvnb6q0dVRc9Av0HWa5_
+- Subdomain floodsense.unindra.web.id disiapkan, deploy belum live
 
 ## Dataset
-- Pelatihan: Kaggle Flood Prediction Dataset (Naiya Khalid), berkas flood.csv,
-  50.000 baris x 21 kolom (20 fitur skor lingkungan + FloodProbability), lisensi CC0.
-  URL: https://www.kaggle.com/datasets/naiyakhalid/flood-prediction-dataset
-  Diunduh tanpa login lewat endpoint publik Kaggle API. Skema sama dengan dataset
-  50.000 baris 21 fitur jurnal JAIC 2025 (Hybrid PSO-XGBoost).
-- Historis: BNPB Portal Satu Data Bencana Indonesia, Kompilasi Data Kejadian dan
-  Dampak Bencana, kejadian banjir 2010-2024 dan per provinsi 2024.
-  URL: https://data.bnpb.go.id/dataset/data-bencana-indonesia
-  Lisensi Open Data Commons Attribution. Unduhan XLSX langsung terhalang tantangan
-  Cloudflare dari VM pengembangan, data diambil lewat CKAN datastore API resmi.
 
-Target kategori dari FloodProbability: Rendah <0,45; Sedang 0,45-0,55; Tinggi >0,55.
+- Pelatihan: Kaggle Flood Prediction Dataset oleh Naiya Khalid, 50.000 baris dan 21 kolom, lisensi CC0, https://www.kaggle.com/datasets/naiyakhalid/flood-prediction-dataset
+- Konteks historis: Portal Satu Data Bencana Indonesia BNPB, kejadian banjir 2010 sampai 2024, https://data.bnpb.go.id/dataset/data-bencana-indonesia
 
-## Cara menjalankan
+Data BNPB dipakai untuk konteks historis dan peta, bukan untuk melatih model. Fitur pelatihan berupa skor lingkungan dari dataset Kaggle, keterbatasan ini dijelaskan di laporan paket lengkap.
+
+## Hasil
+
+XGBoost hasil tuning RandomizedSearchCV menjadi model final dengan akurasi 0,9329 dan F1 macro 0,9005.
+
+## Berkas
+
+| Berkas | Keterangan |
+| --- | --- |
+| `notebook_pelatihan_floodsense.ipynb` | Notebook pelatihan dan evaluasi |
+| `train.py` | Script pelatihan model |
+| `app.py` | Aplikasi web Streamlit |
+| `requirements.txt` | Dependensi proyek |
+
+Data `flood.csv` dan model hasil pelatihan berada di folder Drive paket lengkap.
+
+## Menjalankan Lokal
+
 ```bash
 pip install -r requirements.txt
 python train.py
 streamlit run app.py
 ```
-Notebook pelatihan: notebook_pelatihan_floodsense.ipynb
 
-## Struktur
-- app.py: web Streamlit
-- train.py: EDA, pelatihan Decision Tree, Random Forest, XGBoost, tuning, evaluasi
-- data/: dataset Kaggle dan data BNPB hasil ekstrak
-- model/floodsense_model.joblib: model final
-- output/: ringkasan metrik JSON/TXT dan grafik EDA, confusion matrix, feature importance
+---
 
-## Keterbatasan
-Fitur dataset berupa skor lingkungan sintetis, bukan pengukuran cuaca atau ketinggian
-air asli Indonesia. Prediksi bersifat demonstrasi tugas, bukan peringatan dini resmi.
-Data BNPB hanya konteks historis dan peta, tidak dipakai melatih model.
+[Kembali ke daftar bab](../README.md)
