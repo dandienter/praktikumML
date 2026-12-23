@@ -1,10 +1,9 @@
 # Bab 4: Feature Engineering: Konstruksi, Seleksi Fitur, dan Pipeline Scikit-Learn
-<p>
-  <a href="https://colab.research.google.com/github/dandienter/praktikumML/blob/main/bab-04-feature-engineering-pipeline/praktikum-bab-04.ipynb">
-    <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab">
-  </a>
-  <a href="Modul_Bab4_Implementasi_Python.pdf">📄 Modul PDF</a>
-</p>
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dandienter/praktikumML/blob/main/bab-04-feature-engineering-pipeline/praktikum-bab-04.ipynb) [![Modul PDF](https://img.shields.io/badge/Modul-PDF-red?style=flat-square)](Modul_Bab4_Implementasi_Python.pdf) [![Daftar Bab](https://img.shields.io/badge/Kembali-Daftar_Bab-1E7A46?style=flat-square)](../README.md#daftar-bab)
+
+> **Hasil utama:** R2 uji 0,9114 pada pipeline Random Forest. Data: Breast Cancer, Titanic, properti sintetis.
+
 
 ## Tujuan
 Latihan Praktikum Bab 4: membandingkan tiga pendekatan feature selection (filter, wrapper, embedded) dan membangun pipeline lengkap dengan ColumnTransformer (dataset Breast Cancer + Titanic).
@@ -34,3 +33,7 @@ Tiga percobaan mandiri di dataset sintetis properti (500 baris, setup datanya di
 
 ---
 <sub>← <a href="../README.md">Kembali ke daftar bab</a></sub>
+
+---
+
+Navigasi: [Bab 3](../bab-03-data-preparation/README.md) | [Daftar Bab](../README.md#daftar-bab) | [Bab 5](../bab-05-decision-tree-pruning/README.md)

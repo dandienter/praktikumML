@@ -1,10 +1,9 @@
 # Bab 10: Clustering
-<p>
-  <a href="https://colab.research.google.com/github/dandienter/praktikumML/blob/main/bab-10-clustering/praktikum-bab-10.ipynb">
-    <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab">
-  </a>
-  <a href="Modul_Bab10_Implementasi_Python.pdf">📄 Modul PDF</a>
-</p>
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dandienter/praktikumML/blob/main/bab-10-clustering/praktikum-bab-10.ipynb) [![Modul PDF](https://img.shields.io/badge/Modul-PDF-red?style=flat-square)](Modul_Bab10_Implementasi_Python.pdf) [![Daftar Bab](https://img.shields.io/badge/Kembali-Daftar_Bab-1E7A46?style=flat-square)](../README.md#daftar-bab)
+
+> **Hasil utama:** Silhouette DBSCAN 0,7298, K-Means 0,7185. Data: Pelanggan sintetis.
+
 
 ## Tujuan
 Memahami clustering (unsupervised learning) dan menentukan jumlah cluster optimal lewat Elbow Method serta Silhouette Score, lalu membandingkan K-Means, Agglomerative Clustering, dan DBSCAN pada dataset yang sama. Dilengkapi tiga Percobaan Mandiri: perbandingan inisialisasi KMeans (random vs k-means++), pengaruh scaling fitur terhadap clustering, dan sensitivitas DBSCAN terhadap parameter eps.
@@ -26,3 +25,7 @@ Data sintetis pelanggan dari `sklearn.datasets.make_blobs` (1000 baris, 2 fitur:
 
 ---
 <sub>← <a href="../README.md">Kembali ke daftar bab</a></sub>
+
+---
+
+Navigasi: [Bab 9](../bab-09-ensemble-methods/README.md) | [Daftar Bab](../README.md#daftar-bab) | [Bab 11](../bab-11-pca-reduksi-dimensi/README.md)

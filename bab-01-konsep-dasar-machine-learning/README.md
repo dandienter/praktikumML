@@ -1,10 +1,9 @@
 # Bab 1: Konsep Dasar Machine Learning
-<p>
-  <a href="https://colab.research.google.com/github/dandienter/praktikumML/blob/main/bab-01-konsep-dasar-machine-learning/praktikum-bab-01.ipynb">
-    <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab">
-  </a>
-  <a href="Modul_Bab1_Implementasi_Python.pdf">📄 Modul PDF</a>
-</p>
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dandienter/praktikumML/blob/main/bab-01-konsep-dasar-machine-learning/praktikum-bab-01.ipynb) [![Modul PDF](https://img.shields.io/badge/Modul-PDF-red?style=flat-square)](Modul_Bab1_Implementasi_Python.pdf) [![Daftar Bab](https://img.shields.io/badge/Kembali-Daftar_Bab-1E7A46?style=flat-square)](../README.md#daftar-bab)
+
+> **Hasil utama:** Akurasi uji 100,00 persen (k=3 dan k=5). Data: Iris, KNN.
+
 
 ## Tujuan
 Memahami definisi, kategori, dan tahapan kerja Machine Learning melalui alur end-to-end paling sederhana (dataset Iris + KNN).
@@ -23,3 +22,7 @@ Memahami definisi, kategori, dan tahapan kerja Machine Learning melalui alur end
 
 ---
 <sub>← <a href="../README.md">Kembali ke daftar bab</a></sub>
+
+---
+
+Navigasi: [Daftar Bab](../README.md#daftar-bab) | [Daftar Bab](../README.md#daftar-bab) | [Bab 2](../bab-02-workflow-crisp-dm-bias-variance/README.md)

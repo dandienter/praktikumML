@@ -1,10 +1,9 @@
 # Bab 7: Evaluasi Model Klasifikasi
-<p>
-  <a href="https://colab.research.google.com/github/dandienter/praktikumML/blob/main/bab-07-evaluasi-model/praktikum-bab-07.ipynb">
-    <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab">
-  </a>
-  <a href="Modul_Bab7_Implementasi_Python.pdf">📄 Modul PDF</a>
-</p>
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dandienter/praktikumML/blob/main/bab-07-evaluasi-model/praktikum-bab-07.ipynb) [![Modul PDF](https://img.shields.io/badge/Modul-PDF-red?style=flat-square)](Modul_Bab7_Implementasi_Python.pdf) [![Daftar Bab](https://img.shields.io/badge/Kembali-Daftar_Bab-1E7A46?style=flat-square)](../README.md#daftar-bab)
+
+> **Hasil utama:** Akurasi 0,9825, F1 0,9861, CV F1 0,9794. Data: Breast Cancer.
+
 
 ## Tujuan
 Menyusun laporan evaluasi model klasifikasi yang komprehensif (confusion matrix, precision/recall/F1, ROC curve, PR curve) serta membandingkan beberapa algoritma secara andal memakai Stratified k-Fold cross-validation. Dilengkapi tiga percobaan mandiri: single split vs cross-validation, pengaruh `random_state` ke hasil split, dan perbandingan akurasi vs F1 di data imbalance.
@@ -26,3 +25,7 @@ Menjalankan evaluasi model secara end-to-end (Modul 7.12): Logistic Regression p
 
 ---
 <sub>← <a href="../README.md">Kembali ke daftar bab</a></sub>
+
+---
+
+Navigasi: [Bab 6](../bab-06-knn-naive-bayes/README.md) | [Daftar Bab](../README.md#daftar-bab) | [Bab 8](../bab-08-support-vector-machine/README.md)

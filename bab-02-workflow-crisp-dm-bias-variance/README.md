@@ -1,10 +1,9 @@
 # Bab 2: Workflow Machine Learning, CRISP-DM, dan Diagnosis Bias-Variance
-<p>
-  <a href="https://colab.research.google.com/github/dandienter/praktikumML/blob/main/bab-02-workflow-crisp-dm-bias-variance/praktikum-bab-02.ipynb">
-    <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab">
-  </a>
-  <a href="Modul_Bab2_Implementasi_Python.pdf">📄 Modul PDF</a>
-</p>
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dandienter/praktikumML/blob/main/bab-02-workflow-crisp-dm-bias-variance/praktikum-bab-02.ipynb) [![Modul PDF](https://img.shields.io/badge/Modul-PDF-red?style=flat-square)](Modul_Bab2_Implementasi_Python.pdf) [![Daftar Bab](https://img.shields.io/badge/Kembali-Daftar_Bab-1E7A46?style=flat-square)](../README.md#daftar-bab)
+
+> **Hasil utama:** Akurasi uji 0,835, validasi 0,836, model seimbang. Data: Telco Churn, data sintetis.
+
 
 ## Tujuan
 Memahami 6 fase CRISP-DM lewat studi kasus nyata dan cara mendiagnosis bias-variance lewat learning curve (data sintetis + Decision Tree).
@@ -36,3 +35,7 @@ Data sintetis `make_classification` (1000 sampel, 10 fitur, 6 informatif, imbala
 
 ---
 <sub>← <a href="../README.md">Kembali ke daftar bab</a></sub>
+
+---
+
+Navigasi: [Bab 1](../bab-01-konsep-dasar-machine-learning/README.md) | [Daftar Bab](../README.md#daftar-bab) | [Bab 3](../bab-03-data-preparation/README.md)

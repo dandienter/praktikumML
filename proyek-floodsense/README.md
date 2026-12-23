@@ -1,4 +1,7 @@
 # FloodSense - Prediksi Risiko Banjir
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dandienter/praktikumML/blob/main/proyek-floodsense/notebook_pelatihan_floodsense.ipynb) [![Paket Drive](https://img.shields.io/badge/Paket_Lengkap-Google_Drive-blue?style=flat-square)](https://drive.google.com/drive/folders/161gaWsn8OnvgRvnb6q0dVRc9Av0HWa5_) [![Daftar Bab](https://img.shields.io/badge/Kembali-Daftar_Bab-1E7A46?style=flat-square)](../README.md#daftar-bab)
+
+> **Hasil utama:** XGBoost tuning akurasi 0,9329, F1 macro 0,9005.
 
 Proyek alternatif Machine Learning untuk prediksi kategori risiko banjir Rendah, Sedang, dan Tinggi.
 

@@ -1,5 +1,10 @@
 # Bab 14 - Mini Project End-to-End
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dandienter/praktikumML/blob/main/bab-14-mini-project-end-to-end/Notebook%20Bab%2014%20SIAGA.ipynb) [![Modul PDF](https://img.shields.io/badge/Modul-PDF-red?style=flat-square)](Modul_Bab14_Implementasi_Python.pdf) [![Daftar Bab](https://img.shields.io/badge/Kembali-Daftar_Bab-1E7A46?style=flat-square)](../README.md#daftar-bab)
+
+> **Hasil utama:** Random Forest akurasi 76,4 persen, F1 macro 0,7159. Data: UCI Dropout 4.424 mahasiswa.
+
+
 ## SIAGA, Proyek Akhir
 
 **Laporan Mini Project SIAGA: Sistem Informasi Akademik untuk Prediksi Risiko Gagal Studi Mahasiswa Menggunakan Machine Learning**
@@ -42,3 +47,7 @@ Isi nilai semester 1 dan 2 skala 0 sampai 20, mata kuliah diambil dan lulus, tun
 ---
 
 [Kembali ke daftar bab](../README.md)
+
+---
+
+Navigasi: [Bab 13](../bab-13-convolutional-neural-networks/README.md) | [Daftar Bab](../README.md#daftar-bab) | [Daftar Bab](../README.md#daftar-bab)

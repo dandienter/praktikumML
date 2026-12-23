@@ -1,10 +1,9 @@
 # Bab 5: Decision Tree dan Teknik Pruning
-<p>
-  <a href="https://colab.research.google.com/github/dandienter/praktikumML/blob/main/bab-05-decision-tree-pruning/praktikum-bab-05.ipynb">
-    <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab">
-  </a>
-  <a href="Modul_Bab5_Implementasi_Python.pdf">📄 Modul PDF</a>
-</p>
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dandienter/praktikumML/blob/main/bab-05-decision-tree-pruning/praktikum-bab-05.ipynb) [![Modul PDF](https://img.shields.io/badge/Modul-PDF-red?style=flat-square)](Modul_Bab5_Implementasi_Python.pdf) [![Daftar Bab](https://img.shields.io/badge/Kembali-Daftar_Bab-1E7A46?style=flat-square)](../README.md#daftar-bab)
+
+> **Hasil utama:** Akurasi uji terbaik 0,9474, alpha optimal 0,002866. Data: Breast Cancer.
+
 
 ## Tujuan
 Memahami teknik pruning untuk mengatasi overfitting pada decision tree lewat Latihan Praktikum: pre-pruning (grid manual `max_depth` x `min_samples_leaf`) dan post-pruning (cost complexity pruning path).
@@ -30,3 +29,7 @@ Tiga percobaan mandiri di dataset Breast Cancer (setup datanya ditulis ulang tia
 
 ---
 <sub>← <a href="../README.md">Kembali ke daftar bab</a></sub>
+
+---
+
+Navigasi: [Bab 4](../bab-04-feature-engineering-pipeline/README.md) | [Daftar Bab](../README.md#daftar-bab) | [Bab 6](../bab-06-knn-naive-bayes/README.md)

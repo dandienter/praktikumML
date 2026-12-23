@@ -1,10 +1,9 @@
 # Bab 3 - Data Preparation Lanjutan: Missing Values dan Imbalanced Data
-<p>
-  <a href="https://colab.research.google.com/github/dandienter/praktikumML/blob/main/bab-03-data-preparation/praktikum-bab-03.ipynb">
-    <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab">
-  </a>
-  <a href="Modul_Bab3_Implementasi_Python.pdf">📄 Modul PDF</a>
-</p>
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dandienter/praktikumML/blob/main/bab-03-data-preparation/praktikum-bab-03.ipynb) [![Modul PDF](https://img.shields.io/badge/Modul-PDF-red?style=flat-square)](Modul_Bab3_Implementasi_Python.pdf) [![Daftar Bab](https://img.shields.io/badge/Kembali-Daftar_Bab-1E7A46?style=flat-square)](../README.md#daftar-bab)
+
+> **Hasil utama:** SMOTE F1 0,367 terbaik, KNN Imputer F1 0,308. Data: Data sintetis imbalanced.
+
 
 ## Tujuan
 Mengerjakan **Latihan Praktikum Modul Bab 3 bagian 3.10**: membandingkan strategi imputasi missing value (mean vs KNN Imputer) dan mengukur efektivitas penanganan data tidak seimbang (baseline, SMOTE, undersampling, class_weight) dengan metrik F1-score.
@@ -35,3 +34,7 @@ Data sintetis dari `sklearn.datasets.make_classification` (n=2000, 8 fitur, rasi
 
 ---
 <sub>← <a href="../README.md">Kembali ke daftar bab</a></sub>
+
+---
+
+Navigasi: [Bab 2](../bab-02-workflow-crisp-dm-bias-variance/README.md) | [Daftar Bab](../README.md#daftar-bab) | [Bab 4](../bab-04-feature-engineering-pipeline/README.md)

@@ -1,10 +1,9 @@
 # Bab 8: Support Vector Machine
-<p>
-  <a href="https://colab.research.google.com/github/dandienter/praktikumML/blob/main/bab-08-support-vector-machine/praktikum-bab-08.ipynb">
-    <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab">
-  </a>
-  <a href="Modul_Bab8_Implementasi_Python.pdf">📄 Modul PDF</a>
-</p>
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dandienter/praktikumML/blob/main/bab-08-support-vector-machine/praktikum-bab-08.ipynb) [![Modul PDF](https://img.shields.io/badge/Modul-PDF-red?style=flat-square)](Modul_Bab8_Implementasi_Python.pdf) [![Daftar Bab](https://img.shields.io/badge/Kembali-Daftar_Bab-1E7A46?style=flat-square)](../README.md#daftar-bab)
+
+> **Hasil utama:** Akurasi uji 0,9825, C=10, gamma=0,01. Data: Breast Cancer.
+
 
 ## Tujuan
 Memahami cara kerja SVM (margin maksimum, kernel trick, parameter C dan gamma) lewat dua Latihan Praktikum (perbandingan kernel linear/polynomial/RBF dan visualisasi decision boundary) plus tiga Percobaan Mandiri: pengaruh parameter C (C kecil vs C besar), kernel linear vs RBF di data melingkar, dan pentingnya scaling fitur.
@@ -26,3 +25,7 @@ Menjalankan SVM secara end-to-end (Modul 8.10): Pipeline StandardScaler + SVC ke
 
 ---
 <sub>← <a href="../README.md">Kembali ke daftar bab</a></sub>
+
+---
+
+Navigasi: [Bab 7](../bab-07-evaluasi-model/README.md) | [Daftar Bab](../README.md#daftar-bab) | [Bab 9](../bab-09-ensemble-methods/README.md)

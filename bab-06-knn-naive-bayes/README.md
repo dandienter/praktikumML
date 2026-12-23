@@ -1,10 +1,9 @@
 # Bab 6: K-Nearest Neighbors dan Naive Bayes
-<p>
-  <a href="https://colab.research.google.com/github/dandienter/praktikumML/blob/main/bab-06-knn-naive-bayes/praktikum-bab-06.ipynb">
-    <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab">
-  </a>
-  <a href="Modul_Bab6_Implementasi_Python.pdf">📄 Modul PDF</a>
-</p>
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dandienter/praktikumML/blob/main/bab-06-knn-naive-bayes/praktikum-bab-06.ipynb) [![Modul PDF](https://img.shields.io/badge/Modul-PDF-red?style=flat-square)](Modul_Bab6_Implementasi_Python.pdf) [![Daftar Bab](https://img.shields.io/badge/Kembali-Daftar_Bab-1E7A46?style=flat-square)](../README.md#daftar-bab)
+
+> **Hasil utama:** Wine KNN dan Naive Bayes sama 0,972. Data: Wine, Breast Cancer, teks spam.
+
 
 ## Tujuan
 Mengikuti modul Bab 6 bagian 6.16 (Praktikum 6.1-6.7): membandingkan KNN dan Naive Bayes pada dataset Wine (akurasi, pengaruh nilai k, klasifikasi teks spam), lalu mengerjakan Latihan Praktikum 6.17: perbandingan KNN vs Naive Bayes pada dataset Breast Cancer (akurasi, waktu pelatihan, waktu prediksi) dan klasifikasi teks MultinomialNB dengan evaluasi train-test split.
@@ -25,3 +24,7 @@ Mengikuti modul Bab 6 bagian 6.16 (Praktikum 6.1-6.7): membandingkan KNN dan Nai
 
 ---
 <sub>← <a href="../README.md">Kembali ke daftar bab</a></sub>
+
+---
+
+Navigasi: [Bab 5](../bab-05-decision-tree-pruning/README.md) | [Daftar Bab](../README.md#daftar-bab) | [Bab 7](../bab-07-evaluasi-model/README.md)

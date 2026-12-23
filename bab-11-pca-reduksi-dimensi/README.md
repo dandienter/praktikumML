@@ -1,10 +1,9 @@
 # Bab 11: PCA dan Reduksi Dimensi
-<p>
-  <a href="https://colab.research.google.com/github/dandienter/praktikumML/blob/main/bab-11-pca-reduksi-dimensi/praktikum-bab-11.ipynb">
-    <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab">
-  </a>
-  <a href="Modul_Bab11_Implementasi_Python.pdf">📄 Modul PDF</a>
-</p>
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dandienter/praktikumML/blob/main/bab-11-pca-reduksi-dimensi/praktikum-bab-11.ipynb) [![Modul PDF](https://img.shields.io/badge/Modul-PDF-red?style=flat-square)](Modul_Bab11_Implementasi_Python.pdf) [![Daftar Bab](https://img.shields.io/badge/Kembali-Daftar_Bab-1E7A46?style=flat-square)](../README.md#daftar-bab)
+
+> **Hasil utama:** 5 komponen 80,16 persen varians, akurasi KNN 0,9778. Data: Wine, Breast Cancer.
+
 
 ## Tujuan
 Mengerjakan Latihan Praktikum Modul Bab 11 bagian 11.12: menentukan jumlah komponen PCA optimal lewat variance threshold dan membandingkan visualisasi PCA, t-SNE, dan LDA pada dataset yang sama. Dilengkapi tiga Percobaan Mandiri: analisis varians PCA lewat scree plot, pengaruh PCA terhadap akurasi dan waktu prediksi KNN, serta perbandingan visualisasi 2D antara fitur mentah dan komponen PCA.
@@ -26,3 +25,7 @@ Menjalankan reduksi dimensi secara end-to-end (Modul 11.11) pada dataset Wine: 5
 
 ---
 <sub>← <a href="../README.md">Kembali ke daftar bab</a></sub>
+
+---
+
+Navigasi: [Bab 10](../bab-10-clustering/README.md) | [Daftar Bab](../README.md#daftar-bab) | [Bab 12](../bab-12-neural-networks/README.md)
