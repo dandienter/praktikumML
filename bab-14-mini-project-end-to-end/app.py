@@ -1,6 +1,8 @@
 # SIAGA - Aplikasi Web Prediksi Risiko Dropout Mahasiswa
 # Cara menjalankan: streamlit run app.py
+import base64
 import json
+import os
 import joblib
 import numpy as np
 import pandas as pd
@@ -41,6 +43,11 @@ st.write('Isi profil mahasiswa di bawah ini, lalu klik tombol Prediksi. '
 
 @st.cache_resource
 def muat_model():
+    if not os.path.exists('model_dropout.pkl') and os.path.exists('model_dropout.pkl.b64'):
+        with open('model_dropout.pkl.b64', 'rb') as f:
+            data = base64.b64decode(f.read())
+        with open('model_dropout.pkl', 'wb') as f:
+            f.write(data)
     model = joblib.load('model_dropout.pkl')
     default = json.load(open('fitur_default.json'))
     return model, default

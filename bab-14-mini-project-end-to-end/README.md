@@ -13,7 +13,7 @@
 - Web live: https://siaga.unindra.web.id
 - Notebook: [buka di Colab](https://colab.research.google.com/github/dandienter/praktikumML/blob/main/bab-14-mini-project-end-to-end/Notebook%20Bab%2014%20SIAGA.ipynb)
 - Data: [data/Data SIAGA.csv](data/Data%20SIAGA.csv)
-- Paket laporan, presentasi, panduan demo, video, dan model: https://drive.google.com/drive/folders/1DR8g9ZwzQfWFM06yLWQ4oxYGu5atWFuP
+- Paket laporan, presentasi, panduan demo, dan video: https://drive.google.com/drive/folders/1DR8g9ZwzQfWFM06yLWQ4oxYGu5atWFuP
 - Sumber dataset: UCI Predict Students Dropout and Academic Success, https://archive.ics.uci.edu/dataset/697/predict+students+dropout+and+academic+success
 
 SIAGA membandingkan Logistic Regression, SVM, Random Forest, dan Gradient Boosting pada 4.424 data mahasiswa dengan target Dropout, Enrolled, dan Graduate. Random Forest menjadi model final dengan akurasi 76,4 persen dan F1 macro 0,7159. Tuning GridSearchCV menghasilkan F1 macro 0,7074 sehingga model dasar tetap dipilih.
@@ -30,13 +30,18 @@ Klik tombol Open In Colab di atas, lalu Runtime, Run all. Sel data otomatis menc
 | `app.py` | Aplikasi web Streamlit SIAGA |
 | `fitur_default.json` | Nilai awal fitur aplikasi |
 | `requirements-siaga.txt` | Dependensi aplikasi SIAGA |
+| `model_dropout.pkl.b64` | Model final Random Forest terkompresi xz lalu base64, sekitar 3,1 MB |
 | `data/Data SIAGA.csv` | Dataset 4.424 baris dan 37 kolom |
 
-Model `model_dropout.pkl` berukuran sekitar 23 MB berada di folder Drive paket lengkap, tidak disimpan di GitHub.
+Model final disimpan di repo ini sebagai `model_dropout.pkl.b64`. Berkas aslinya `model_dropout.pkl` sekitar 23 MB, dikompresi xz menjadi sekitar 2,4 MB lalu di-encode base64 supaya bisa disimpan sebagai teks di GitHub. `app.py` otomatis men-decode berkas itu menjadi `model_dropout.pkl` saat pertama dijalankan, dan hasil decode bisa langsung dimuat `joblib.load`.
 
 ## Menjalankan SIAGA Lokal
 
-Unduh `model_dropout.pkl` dari folder Drive, lalu letakkan di folder ini bersama `app.py` dan `fitur_default.json`.
+Clone repo ini, masuk folder ini, lalu jalankan perintah di bawah. Model sudah ada di folder ini sebagai `model_dropout.pkl.b64` dan `app.py` men-decode-nya otomatis. Decode manual bila perlu:
+
+```bash
+python -c "import base64; open('model_dropout.pkl','wb').write(base64.b64decode(open('model_dropout.pkl.b64','rb').read()))"
+```
 
 ```bash
 pip install -r requirements-siaga.txt
