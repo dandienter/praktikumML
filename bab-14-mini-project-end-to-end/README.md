@@ -1,9 +1,8 @@
 # Bab 14 - Mini Project End-to-End
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dandienter/praktikumML/blob/main/bab-14-mini-project-end-to-end/Notebook%20Bab%2014%20SIAGA.ipynb) [![Modul PDF](https://img.shields.io/badge/Modul-PDF-red?style=flat-square)](Modul_Bab14_Implementasi_Python.pdf) [![Daftar Bab](https://img.shields.io/badge/Kembali-Daftar_Bab-1E7A46?style=flat-square)](../README.md#daftar-bab)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dandienter/praktikumML/blob/main/bab-14-mini-project-end-to-end/Notebook%20Bab%2014%20SIAGA.ipynb) [![Daftar Bab](https://img.shields.io/badge/Kembali-Daftar_Bab-1E7A46?style=flat-square)](../README.md#daftar-bab)
 
 > **Hasil utama:** Random Forest akurasi 76,4 persen, F1 macro 0,7159. Data: UCI Dropout 4.424 mahasiswa.
-
 
 ## SIAGA, Proyek Akhir
 
@@ -12,7 +11,6 @@
 - Creator: Ahmad Dandi Subhani, NPM 202343500126, Teknik Informatika UNINDRA kelas R7B
 - Dosen pengampu: Nurfidah Dwitiyanti
 - Web live: https://siaga.unindra.web.id
-- Modul: [Modul_Bab14_Implementasi_Python.pdf](Modul_Bab14_Implementasi_Python.pdf)
 - Notebook: [buka di Colab](https://colab.research.google.com/github/dandienter/praktikumML/blob/main/bab-14-mini-project-end-to-end/Notebook%20Bab%2014%20SIAGA.ipynb)
 - Data: [data/Data SIAGA.csv](data/Data%20SIAGA.csv)
 - Paket laporan, presentasi, panduan demo, video, dan model: https://drive.google.com/drive/folders/1DR8g9ZwzQfWFM06yLWQ4oxYGu5atWFuP
@@ -20,11 +18,14 @@
 
 SIAGA membandingkan Logistic Regression, SVM, Random Forest, dan Gradient Boosting pada 4.424 data mahasiswa dengan target Dropout, Enrolled, dan Graduate. Random Forest menjadi model final dengan akurasi 76,4 persen dan F1 macro 0,7159. Tuning GridSearchCV menghasilkan F1 macro 0,7074 sehingga model dasar tetap dipilih.
 
+## Menjalankan Notebook di Colab
+
+Klik tombol Open In Colab di atas, lalu Runtime, Run all. Sel data otomatis mencari berkas data lokal, dan bila tidak ada, mengunduh `Data SIAGA.csv` dari repo ini, jadi tidak perlu unggah manual. Notebook melatih ulang model dari data dan menyimpan `model_dropout.pkl` hasil latihan di sesi Colab.
+
 ## Berkas SIAGA
 
 | Berkas | Keterangan |
 | --- | --- |
-| `Modul_Bab14_Implementasi_Python.pdf` | Modul Bab 14 format sama bab lain, materi mini project SIAGA |
 | `Notebook Bab 14 SIAGA.ipynb` | Pelatihan, komparasi model, tuning, dan evaluasi |
 | `app.py` | Aplikasi web Streamlit SIAGA |
 | `fitur_default.json` | Nilai awal fitur aplikasi |
@@ -42,7 +43,11 @@ pip install -r requirements-siaga.txt
 streamlit run app.py
 ```
 
-Isi nilai semester 1 dan 2 skala 0 sampai 20, mata kuliah diambil dan lulus, tunggakan, beasiswa, kelancaran biaya, dan umur masuk kuliah, lalu klik Prediksi. Hasilnya alat bantu peringatan dini, bukan keputusan akhir.
+Isi nilai semester 1 dan 2 skala 0 sampai 20, mata kuliah diambil dan lulus, tunggakan, beasiswa, kelancaran biaya, dan umur masuk kuliah, lalu klik Prediksi.
+
+## Batasan
+
+Hasil prediksi SIAGA adalah alat bantu peringatan dini, bukan keputusan akhir, dan model perlu dilatih atau divalidasi ulang dengan data lokal bila dipakai nyata di Indonesia. Dataset latihnya dari Portugal dengan skala nilai 0 sampai 20, jadi pola dan skalanya perlu disesuaikan sebelum dipakai untuk mahasiswa Indonesia.
 
 ---
 
@@ -50,4 +55,4 @@ Isi nilai semester 1 dan 2 skala 0 sampai 20, mata kuliah diambil dan lulus, tun
 
 ---
 
-Navigasi: [Bab 13](../bab-13-convolutional-neural-networks/README.md) | [Daftar Bab](../README.md#daftar-bab) | [Daftar Bab](../README.md#daftar-bab)
+Navigasi: [Bab 13](../bab-13-convolutional-neural-networks/README.md) | [Daftar Bab](../README.md#daftar-bab)
