@@ -43,7 +43,6 @@ Setiap bab berisi notebook yang sudah dieksekusi lengkap dengan output dan visua
 - [Daftar Bab](#daftar-bab)
 - [Hasil Utama Tiap Bab](#hasil-utama-tiap-bab)
 - [Proyek Akhir SIAGA](#proyek-akhir-siaga)
-- [Proyek Alternatif FloodSense](#proyek-alternatif-floodsense)
 - [Struktur Repositori](#struktur-repositori)
 - [Cara Menjalankan](#cara-menjalankan)
 - [Glosarium](#glosarium)
@@ -118,23 +117,6 @@ SIAGA memprediksi risiko mahasiswa **Dropout**, **Enrolled** (masih kuliah), ata
 
 Model `model_dropout.pkl` sekitar 23 MB berada di folder Drive paket lengkap, tidak disimpan di GitHub. Hasil prediksi SIAGA adalah alat bantu peringatan dini, bukan keputusan akhir, dan model perlu dilatih atau divalidasi ulang dengan data lokal bila dipakai nyata di Indonesia.
 
-## Proyek Alternatif FloodSense
-
-Proyek alternatif prediksi kategori risiko banjir Rendah, Sedang, dan Tinggi.
-
-| Bagian | Isi |
-| --- | --- |
-| Dataset latih | Kaggle Flood Prediction Dataset, 50.000 baris, 21 kolom, lisensi CC0 |
-| Konteks historis | Portal Satu Data Bencana Indonesia BNPB, kejadian banjir 2010 sampai 2024, bukan data latih model |
-| Model final | XGBoost hasil tuning RandomizedSearchCV |
-| Akurasi | 0,9329 |
-| F1 macro | 0,9005 |
-
-- Folder: [proyek-floodsense](proyek-floodsense/README.md)
-- Notebook: [buka di Colab](https://colab.research.google.com/github/dandienter/praktikumML/blob/main/proyek-floodsense/notebook_pelatihan_floodsense.ipynb)
-- Paket lengkap: https://drive.google.com/drive/folders/161gaWsn8OnvgRvnb6q0dVRc9Av0HWa5_
-- Subdomain floodsense.unindra.web.id disiapkan, deploy belum live
-
 ## Struktur Repositori
 
 ```text
@@ -154,7 +136,6 @@ praktikumML/
     requirements-siaga.txt          dependensi aplikasi SIAGA
     data/Data SIAGA.csv             dataset 4.424 baris, 37 kolom
     README.md                       ringkasan proyek akhir SIAGA
-  proyek-floodsense/                proyek alternatif FloodSense
   tools/                            pembangun modul PDF dan glosarium
 ```
 
